@@ -1,57 +1,63 @@
 # Raushan Raj
 
-**AI Automation Engineering | Senior SDET | Quality Engineering & Test Architecture**
+### Senior SDET | Test Automation Lead | AI & GenAI Quality Engineering
 
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?logo=github&logoColor=white)](https://github.com/raushan-raj-ai-engineer)
+**10+ years of experience · Automation architecture · Enterprise quality engineering · AI-powered test platforms**
 
-I bring 10 years of software test automation experience to the development of reliable, maintainable automation systems. My current engineering focus is combining established quality engineering practices with large language models, retrieval-augmented generation (RAG), and intelligent automation.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raushan-raj-ai-engineer/) [![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?logo=github&logoColor=white)](https://github.com/raushan-raj-ai-engineer) [![TestigentAI](https://img.shields.io/badge/TestigentAI-Product%20Showcase-2563EB)](https://github.com/raushan-raj-ai-engineer/testigent-ai-showcase)
 
-I build frameworks and tools that help engineers author, execute, maintain and diagnose tests with less repetitive work, while preserving human review, meaningful assertions, security and reproducibility.
+I am a hands-on Test Automation Lead and Senior SDET with 10+ years of experience building scalable automation frameworks for enterprise applications, distributed systems and microservices across banking, insurance, healthcare and FinTech.
 
-## Featured engineering projects
+I combine **Playwright, Python, TypeScript, API automation, SQL and CI/CD** with **LLM evaluation, RAG, Model Context Protocol (MCP), agentic AI and intelligent test generation**. My focus is automation strategy, architecture, technical leadership and reliable quality engineering for both conventional and AI-enabled applications.
 
-| Project | What it demonstrates |
+## Professional impact
+
+| ~50% | 150+ | 50+ | 5 |
+| :---: | :---: | :---: | :---: |
+| Reduction in manual testing effort through continuous regression | Banking onboarding and loan workflow tests automated | Critical REST endpoints covered | Junior SDETs mentored |
+
+- Architected Python and TypeScript Playwright frameworks from scratch for UI, API and database validation, authentication, dynamic test data and parallel execution.
+- Integrated automated regression with Azure DevOps, GitHub Actions and Docker.
+- Designed a Playwright MCP testing assistant using Python, FastAPI and local/cloud LLMs for application exploration and test generation.
+- Implemented AI-assisted failure analysis and self-healing locator approaches; used DeepEval for LLM output and hallucination evaluation.
+- Led legacy automation using CodeceptJS and WebdriverIO, reusable engineering standards, code reviews and Agile delivery.
+
+## Technical expertise
+
+| Competency | Technologies and engineering practices |
 | --- | --- |
-| **[TestigentAI](https://github.com/raushan-raj-ai-engineer/testigent-ai-showcase)** — private product, public showcase | AI-powered requirement-to-test workflows, existing framework onboarding, data-driven Playwright automation, secure runtime configuration and execution reporting. Demonstrations available on request. |
-| **[PyRestKit](https://github.com/raushan-raj-ai-engineer/pyrestkit)** | Python REST API automation framework with authentication, response and schema validation, configurable retries, and optional provider-abstracted AI failure analysis. |
-| **[Playwright TypeScript Framework](https://github.com/raushan-raj-ai-engineer/PLAYWRIGHT-TS-FRAMEWORK)** | Web automation framework and Playwright engineering practices. |
+| **Languages** | Python, TypeScript, JavaScript, SQL; Java in public automation projects |
+| **Web & UI automation** | Playwright (Python/TypeScript), Selenium WebDriver, CodeceptJS, WebdriverIO, cross-browser and parallel testing |
+| **API & backend testing** | REST APIs, Python Requests, Postman, Swagger/OpenAPI, JSON Schema, authentication, contract validation, REST Assured |
+| **Test frameworks & design** | pytest, pytest-bdd, BDD, Page Object Model (POM), reusable fixtures, data-driven testing, E2E, integration and regression testing |
+| **AI / GenAI quality** | LLM testing and evaluation, DeepEval, hallucination evaluation, prompt engineering, AI-assisted test generation, self-healing locators, failure diagnostics |
+| **AI engineering** | Playwright MCP, multi-agent workflows, RAG, LLM provider abstraction, structured outputs, human-in-the-loop review |
+| **Backend & data** | FastAPI, SQL Server, PostgreSQL, pgvector, database validation |
+| **DevOps & delivery** | Azure DevOps, GitHub Actions, Jenkins, Docker, Git, CI/CD pipelines |
+| **Reporting & leadership** | Allure, HTML reporting, test strategy, framework architecture, mentoring, code reviews, Scrum and Agile delivery |
+
+## Featured projects
+
+| Project | Engineering focus |
+| --- | --- |
+| **[TestigentAI](https://github.com/raushan-raj-ai-engineer/testigent-ai-showcase)** | AI-powered quality engineering platform: requirement-driven generation, RAG, existing framework reuse, data-driven Playwright tests, runtime data readiness and unified reporting. Private implementation; public showcase. |
+| **[PyRestKit](https://github.com/raushan-raj-ai-engineer/pyrestkit)** | Python REST API automation toolkit published on PyPI, with authentication, schema validation, configurable retries and optional AI-assisted failure analysis. |
+| **[Agentic Content Factory](https://github.com/raushan-raj-ai-engineer/agentic-content-factory)** | Multi-agent AI orchestration with research, generation, fact-checking, validation, human approvals and artifact production. |
+| **[Playwright TypeScript Framework](https://github.com/raushan-raj-ai-engineer/PLAYWRIGHT-TS-FRAMEWORK)** | Browser automation framework and reusable TypeScript automation engineering. |
+| **[REST Assured Automation](https://github.com/raushan-raj-ai-engineer/RestAssuredAutomation)** | Java REST API automation. |
+| **[Python Selenium Framework](https://github.com/raushan-raj-ai-engineer/PythonSeleniumFramework)** | Python browser automation and framework development. |
 | **[Java Selenium BDD Framework](https://github.com/raushan-raj-ai-engineer/JAVASeleniumBDDFrameWork)** | Java-based browser automation and behavior-driven testing. |
-| **[Python Selenium Framework](https://github.com/raushan-raj-ai-engineer/PythonSeleniumFramework)** | Python-based browser automation. |
-| **[REST Assured Automation](https://github.com/raushan-raj-ai-engineer/RestAssuredAutomation)** | Java REST API testing. |
 
-## Flagship product: TestigentAI
+## AI quality engineering: TestigentAI
 
-A privately maintained AI-powered quality engineering platform combining a Python intelligence service with a TypeScript/Playwright automation engine.
+My flagship private project integrates a Python intelligence service with a TypeScript/Playwright automation engine. It demonstrates requirement-to-test generation, retrieval of framework knowledge, validated source reuse, six editable dataset formats, secure environment references and execution diagnostics.
 
-- Requirement-driven scenario and automation authoring from Markdown, with review before applying generated source.
-- Reuse of existing Playwright frameworks, fixtures, Page Objects and workflows.
-- Editable test datasets in Excel, CSV, JSON, XML, YAML and TypeScript.
-- Provider-independent LLM integration and retrieval of relevant framework knowledge.
-- Validated source reuse, secure environment references and runtime data readiness checks.
-- Execution reporting, assertion diagnostics and regression validation.
+**v1.11.0 — stable internal baseline:** 410 passing validation checks across two suites (1 skipped); a separate live SauceDemo regression completed 5/5 tests. Broader live acceptance remains in progress. [View product showcase](https://github.com/raushan-raj-ai-engineer/testigent-ai-showcase).
 
-**Development milestone:** v1.11.0 (stable internal baseline, December 2026). The latest installer recorded 410 passing checks across two validation suites, with one skipped. A separate live SauceDemo regression recorded five passing Playwright tests. Broader provider, first-attempt generation and CI/CD acceptance remain in progress. Product source is private; demonstrations are available on request.
+## Career focus
 
-## Technical focus
+Senior SDET · Test Automation Lead · Test Automation Architect · AI/GenAI Quality Engineer · AI Test Automation Engineer · Quality Engineering Lead
 
-| Area | Technologies and practices |
-| --- | --- |
-| AI engineering | LLM provider abstraction, RAG, structured generation, prompt design, AI-assisted diagnostics, validation and evaluation |
-| UI automation | Playwright, TypeScript, JavaScript, Selenium, Page Object Model, fixtures, parallel execution |
-| API quality engineering | Python, pytest, REST Assured, REST API testing, JSON schema validation, authentication |
-| Software architecture | Modular frameworks, reusable components, Python services, PostgreSQL, pgvector, configuration management |
-| Delivery and reliability | Git, GitHub Actions, Azure Pipelines, CI/CD, regression gates, diagnostics and rollback |
-| Security-minded testing | Secret references, controlled AI inputs, reviewed generated source and runtime readiness |
+I am interested in building scalable automation platforms and testing the reliability of LLM-powered and agentic applications.
 
-## Engineering principles
-
-- Prefer deterministic validation and explicit business assertions over unreviewed AI output.
-- Reuse existing framework components rather than regenerate them unnecessarily.
-- Keep AI optional where traditional automation is sufficient.
-- Design for maintainability, observability, security and repeatable execution.
-
-## Professional interests
-
-Senior AI Automation Engineering · Quality Engineering Architecture · Senior/Staff SDET · AI-enabled test platforms · LLM application testing
-
-Connect with me through my GitHub profile for technical discussions, opportunities and product demonstrations.
+For technical discussions, career opportunities or a product demonstration, [connect with me on LinkedIn](https://www.linkedin.com/in/raushan-raj-ai-engineer/).
