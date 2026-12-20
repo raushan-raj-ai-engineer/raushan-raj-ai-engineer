@@ -12,7 +12,7 @@ I build frameworks and tools that help engineers author, execute, maintain and d
 
 | Project | What it demonstrates |
 | --- | --- |
-| **TestigentAI** — private product | AI-powered requirement-to-test workflows, existing framework onboarding, data-driven Playwright automation, secure runtime configuration and execution reporting. Demonstrations available on request. |
+| **[TestigentAI](https://github.com/raushan-raj-ai-engineer/testigent-ai-showcase)** — private product, public showcase | AI-powered requirement-to-test workflows, existing framework onboarding, data-driven Playwright automation, secure runtime configuration and execution reporting. Demonstrations available on request. |
 | **[PyRestKit](https://github.com/raushan-raj-ai-engineer/pyrestkit)** | Python REST API automation framework with authentication, response and schema validation, configurable retries, and optional provider-abstracted AI failure analysis. |
 | **[Playwright TypeScript Framework](https://github.com/raushan-raj-ai-engineer/PLAYWRIGHT-TS-FRAMEWORK)** | Web automation framework and Playwright engineering practices. |
 | **[Java Selenium BDD Framework](https://github.com/raushan-raj-ai-engineer/JAVASeleniumBDDFrameWork)** | Java-based browser automation and behavior-driven testing. |
